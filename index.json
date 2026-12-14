@@ -93,6 +93,37 @@
       ]
     },
     {
+      "id": "clay.io.ascii_mesh",
+      "displayName": "Clay ASCII Mesh Format (.claymesh)",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT custom mesh importer and exporter (.claymesh) registered cleanly through clay.io.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "io-ascii-mesh",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "io.format"
+      ],
+      "permissions": [
+        "fs.read",
+        "fs.write"
+      ],
+      "abiInterfaces": [
+        "clay.io.v1"
+      ],
+      "tags": [
+        "io",
+        "format",
+        "mesh",
+        "import",
+        "export",
+        "official"
+      ]
+    },
+    {
       "id": "clay.mesh.subdivide_smooth",
       "displayName": "Subdivide & Smooth",
       "version": "1.0.0",
@@ -117,6 +148,37 @@
         "subdivide",
         "smooth",
         "procedural",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.pipeline.qc_validator",
+      "displayName": "Pipeline QC Validator & Studio URI Resolver",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT studio pipeline extension providing PreExport QC validation hooks and studio:// asset URI resolution via clay.io.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "pipeline-qc-validator",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "io.uri_resolver",
+        "io.pipeline_hook"
+      ],
+      "permissions": [
+        "fs.read"
+      ],
+      "abiInterfaces": [
+        "clay.io.v1"
+      ],
+      "tags": [
+        "pipeline",
+        "qc",
+        "validator",
+        "uri-resolver",
+        "studio",
         "official"
       ]
     },
@@ -148,6 +210,38 @@
       ]
     },
     {
+      "id": "clay.rig.picker_ui",
+      "displayName": "2D Canvas Rig Picker",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT dockable 2D canvas rig picker panel with clickable limb/spine controls, menu shortcut, and hot-reload state via clay.ui.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "ui-rig-picker",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "ui.panel",
+        "ui.menu",
+        "ui.action"
+      ],
+      "permissions": [
+        "scene.read"
+      ],
+      "abiInterfaces": [
+        "clay.ui.v1"
+      ],
+      "tags": [
+        "ui",
+        "panel",
+        "canvas",
+        "rigging",
+        "picker",
+        "official"
+      ]
+    },
+    {
       "id": "clay.rig.rbf_pose_driver",
       "displayName": "RBF Pose Driver",
       "version": "1.0.0",
@@ -172,6 +266,37 @@
         "pose-space",
         "corrective",
         "solver",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.tools.surface_placer",
+      "displayName": "Surface Placer Tool",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT interactive viewport tool raycasting scene geometry with surface-normal overlay and configurable placement options via clay.tools.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "tools-surface-placer",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "tool",
+        "overlay"
+      ],
+      "permissions": [
+        "scene.read"
+      ],
+      "abiInterfaces": [
+        "clay.tools.v1"
+      ],
+      "tags": [
+        "tool",
+        "viewport",
+        "raycast",
+        "placement",
+        "overlay",
         "official"
       ]
     }

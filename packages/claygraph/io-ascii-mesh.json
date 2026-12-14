@@ -1,0 +1,31 @@
+{
+  "id": "clay.io.ascii_mesh",
+  "displayName": "Clay ASCII Mesh Format (.claymesh)",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official MIT custom mesh importer and exporter (.claymesh) registered cleanly through clay.io.v1.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "io-ascii-mesh",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "capabilities": [
+    "io.format"
+  ],
+  "permissions": [
+    "fs.read",
+    "fs.write"
+  ],
+  "abiInterfaces": [
+    "clay.io.v1"
+  ],
+  "tags": [
+    "io",
+    "format",
+    "mesh",
+    "import",
+    "export",
+    "official"
+  ]
+}
