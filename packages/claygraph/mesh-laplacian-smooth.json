@@ -1,19 +1,18 @@
 {
-  "id": "clay.mesh.subdivide_smooth",
-  "displayName": "Subdivide & Smooth",
+  "id": "clay.mesh.laplacian_smooth",
+  "displayName": "Laplacian Smooth",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Official MIT procedural mesh operator performing midpoint quad subdivision and iterative Laplacian smoothing via clay.mesh_op.v1.",
+  "description": "Procedural mesh modifier performing iterative Laplacian vertex smoothing with optional boundary preservation via clay.mesh_op.v1.",
   "publisher": "claygraph",
   "trustTier": "official",
   "repository": "https://github.com/claygraph/clay-plugins",
-  "subdirectory": "mesh-subdivide-smooth",
+  "subdirectory": "mesh-laplacian-smooth",
   "defaultRef": "main",
   "minHostAbi": "1.1",
   "provenanceSupported": true,
   "capabilities": [
-    "mesh_op",
-    "schema"
+    "mesh.operator"
   ],
   "permissions": [],
   "abiInterfaces": [
@@ -21,8 +20,9 @@
   ],
   "tags": [
     "mesh",
-    "subdivide",
+    "laplacian",
     "smooth",
+    "modifier",
     "procedural",
     "official"
   ]

@@ -1,18 +1,18 @@
 {
-  "id": "clay.rig.rbf_pose_driver",
-  "displayName": "RBF Pose Driver",
+  "id": "clay.rig.behavior_library",
+  "displayName": "Rig Behavior Solver Library",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Official MIT Gaussian Radial Basis Function (RBF) pose-space corrective rig solver and C# behavior function via clay.rig_solver.v1.",
+  "description": "Native rigging and kinematics solver library providing Two-Bone IK, Limb IK, Dense Chain IK, Chain Dynamics, Pole Angle Chain, Spline IK, and Transform Chain Blend via clay.rig_solver.v1.",
   "publisher": "claygraph",
   "trustTier": "official",
   "repository": "https://github.com/claygraph/clay-plugins",
-  "subdirectory": "rig-rbf-pose-driver",
+  "subdirectory": "rig-behavior-library",
   "defaultRef": "main",
   "minHostAbi": "1.2",
   "provenanceSupported": true,
   "capabilities": [
-    "rig_solver"
+    "rig.solver"
   ],
   "permissions": [],
   "abiInterfaces": [
@@ -20,9 +20,9 @@
   ],
   "tags": [
     "rigging",
-    "rbf",
-    "pose-space",
-    "corrective",
+    "ik",
+    "dynamics",
+    "spline-ik",
     "solver",
     "official"
   ]

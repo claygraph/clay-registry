@@ -3,7 +3,7 @@
   "displayName": "Twist Deformer",
   "version": "1.0.0",
   "license": "MIT",
-  "description": "Official MIT GPU-accelerated twist deformer built strictly on the public Clay Graph C++20 Extension SDK.",
+  "description": "GPU-accelerated twist deformer built on the public Clay Graph C++20 Extension SDK.",
   "publisher": "claygraph",
   "trustTier": "official",
   "repository": "https://github.com/claygraph/clay-plugins",
