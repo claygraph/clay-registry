@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "registry": "https://github.com/claygraph/clay-registry",
+  "packages": [
+    {
+      "id": "clay.anim.foot_lock",
+      "displayName": "Foot Lock Modifier",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT velocity-gated ground contact detection & foot-pinning Animation Mixer modifier via clay.anim_modifier.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "anim-foot-lock",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "anim_modifier"
+      ],
+      "permissions": [],
+      "abiInterfaces": [
+        "clay.anim_modifier.v1"
+      ],
+      "tags": [
+        "animation",
+        "mixer",
+        "foot-lock",
+        "contact",
+        "cleanup",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.anim.spring_overlap",
+      "displayName": "Spring Overlap Modifier",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT stateful second-order spring-damper inertial follow-through Animation Mixer modifier via clay.anim_modifier.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "anim-spring-overlap",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "anim_modifier"
+      ],
+      "permissions": [],
+      "abiInterfaces": [
+        "clay.anim_modifier.v1"
+      ],
+      "tags": [
+        "animation",
+        "mixer",
+        "spring",
+        "overlap",
+        "secondary-motion",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.deformer.twist",
+      "displayName": "Twist Deformer",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT GPU-accelerated twist deformer built strictly on the public Clay Graph C++20 Extension SDK.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "deformer-twist",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "deformer",
+        "schema"
+      ],
+      "permissions": [
+        "gpu.compute",
+        "scene.write"
+      ],
+      "abiInterfaces": [
+        "clay.schema.v1",
+        "clay.deformer.v1",
+        "clay.scene.v1"
+      ],
+      "tags": [
+        "deformer",
+        "gpu",
+        "vulkan",
+        "spirv",
+        "twist",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.mesh.subdivide_smooth",
+      "displayName": "Subdivide & Smooth",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT procedural mesh operator performing midpoint quad subdivision and iterative Laplacian smoothing via clay.mesh_op.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "mesh-subdivide-smooth",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "mesh_op",
+        "schema"
+      ],
+      "permissions": [],
+      "abiInterfaces": [
+        "clay.mesh_op.v1"
+      ],
+      "tags": [
+        "mesh",
+        "subdivide",
+        "smooth",
+        "procedural",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.retarget.ik_contact",
+      "displayName": "Retarget IK Contact Preservation",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT retarget post-solve modifier preventing ground penetration and compensating foot contact height via clay.retarget.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "retarget-ik-contact",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "retarget"
+      ],
+      "permissions": [],
+      "abiInterfaces": [
+        "clay.retarget.v1"
+      ],
+      "tags": [
+        "retarget",
+        "ik",
+        "contact",
+        "foot-ground",
+        "official"
+      ]
+    },
+    {
+      "id": "clay.rig.rbf_pose_driver",
+      "displayName": "RBF Pose Driver",
+      "version": "1.0.0",
+      "license": "MIT",
+      "description": "Official MIT Gaussian Radial Basis Function (RBF) pose-space corrective rig solver and C# behavior function via clay.rig_solver.v1.",
+      "publisher": "claygraph",
+      "trustTier": "official",
+      "repository": "https://github.com/claygraph/clay-plugins",
+      "subdirectory": "rig-rbf-pose-driver",
+      "defaultRef": "main",
+      "minHostAbi": "1.0",
+      "capabilities": [
+        "rig_solver"
+      ],
+      "permissions": [],
+      "abiInterfaces": [
+        "clay.rig_solver.v1"
+      ],
+      "tags": [
+        "rigging",
+        "rbf",
+        "pose-space",
+        "corrective",
+        "solver",
+        "official"
+      ]
+    }
+  ]
+}

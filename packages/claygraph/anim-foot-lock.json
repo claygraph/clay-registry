@@ -1,0 +1,28 @@
+{
+  "id": "clay.anim.foot_lock",
+  "displayName": "Foot Lock Modifier",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official MIT velocity-gated ground contact detection & foot-pinning Animation Mixer modifier via clay.anim_modifier.v1.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "anim-foot-lock",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "capabilities": [
+    "anim_modifier"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.anim_modifier.v1"
+  ],
+  "tags": [
+    "animation",
+    "mixer",
+    "foot-lock",
+    "contact",
+    "cleanup",
+    "official"
+  ]
+}

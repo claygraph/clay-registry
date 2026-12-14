@@ -1,0 +1,28 @@
+{
+  "id": "clay.rig.rbf_pose_driver",
+  "displayName": "RBF Pose Driver",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official MIT Gaussian Radial Basis Function (RBF) pose-space corrective rig solver and C# behavior function via clay.rig_solver.v1.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "rig-rbf-pose-driver",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "capabilities": [
+    "rig_solver"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.rig_solver.v1"
+  ],
+  "tags": [
+    "rigging",
+    "rbf",
+    "pose-space",
+    "corrective",
+    "solver",
+    "official"
+  ]
+}

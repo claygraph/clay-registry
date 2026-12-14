@@ -1,0 +1,27 @@
+{
+  "id": "clay.retarget.ik_contact",
+  "displayName": "Retarget IK Contact Preservation",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official MIT retarget post-solve modifier preventing ground penetration and compensating foot contact height via clay.retarget.v1.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "retarget-ik-contact",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "capabilities": [
+    "retarget"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.retarget.v1"
+  ],
+  "tags": [
+    "retarget",
+    "ik",
+    "contact",
+    "foot-ground",
+    "official"
+  ]
+}
