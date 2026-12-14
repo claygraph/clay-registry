@@ -1,0 +1,29 @@
+{
+  "id": "clay.sim.xpbd_cloth",
+  "displayName": "XPBD Cloth & Chain Solver",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official MIT substepped XPBD distance-constraint cloth & soft-chain solver with analytical plane, sphere, and box collisions via clay.sim_solver.v1.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "sim-xpbd-cloth",
+  "defaultRef": "main",
+  "minHostAbi": "1.8",
+  "provenanceSupported": true,
+  "capabilities": [
+    "sim.solver"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.sim_solver.v1"
+  ],
+  "tags": [
+    "simulation",
+    "cloth",
+    "xpbd",
+    "dynamics",
+    "solver",
+    "official"
+  ]
+}

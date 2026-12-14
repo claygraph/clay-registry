@@ -10,6 +10,7 @@
   "subdirectory": "deformer-twist",
   "defaultRef": "main",
   "minHostAbi": "1.0",
+  "provenanceSupported": true,
   "capabilities": [
     "deformer",
     "schema"

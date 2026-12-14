@@ -9,7 +9,8 @@
   "repository": "https://github.com/claygraph/clay-plugins",
   "subdirectory": "pipeline-qc-validator",
   "defaultRef": "main",
-  "minHostAbi": "1.0",
+  "minHostAbi": "1.7",
+  "provenanceSupported": true,
   "capabilities": [
     "io.uri_resolver",
     "io.pipeline_hook"

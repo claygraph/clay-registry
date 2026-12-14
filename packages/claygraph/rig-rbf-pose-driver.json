@@ -9,7 +9,8 @@
   "repository": "https://github.com/claygraph/clay-plugins",
   "subdirectory": "rig-rbf-pose-driver",
   "defaultRef": "main",
-  "minHostAbi": "1.0",
+  "minHostAbi": "1.2",
+  "provenanceSupported": true,
   "capabilities": [
     "rig_solver"
   ],

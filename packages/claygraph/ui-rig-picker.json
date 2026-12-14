@@ -9,7 +9,8 @@
   "repository": "https://github.com/claygraph/clay-plugins",
   "subdirectory": "ui-rig-picker",
   "defaultRef": "main",
-  "minHostAbi": "1.0",
+  "minHostAbi": "1.5",
+  "provenanceSupported": true,
   "capabilities": [
     "ui.panel",
     "ui.menu",

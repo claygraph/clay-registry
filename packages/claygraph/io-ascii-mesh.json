@@ -9,7 +9,8 @@
   "repository": "https://github.com/claygraph/clay-plugins",
   "subdirectory": "io-ascii-mesh",
   "defaultRef": "main",
-  "minHostAbi": "1.0",
+  "minHostAbi": "1.7",
+  "provenanceSupported": true,
   "capabilities": [
     "io.format"
   ],

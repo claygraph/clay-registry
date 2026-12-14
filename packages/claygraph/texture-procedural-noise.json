@@ -1,0 +1,31 @@
+{
+  "id": "clay.texture.procedural_noise",
+  "displayName": "Procedural Noise & Mesh Baker",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official MIT tileable FBM/Worley procedural texture generator, mesh normal baker, and contrast image filter via clay.texturing.v1.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "texture-procedural-noise",
+  "defaultRef": "main",
+  "minHostAbi": "1.9",
+  "provenanceSupported": true,
+  "capabilities": [
+    "texturing.generator",
+    "texturing.filter"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.texturing.v1"
+  ],
+  "tags": [
+    "texturing",
+    "procedural",
+    "noise",
+    "fbm",
+    "baker",
+    "filter",
+    "official"
+  ]
+}
