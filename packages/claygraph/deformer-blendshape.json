@@ -1,0 +1,38 @@
+{
+  "id": "clay.deformer.blendshape",
+  "displayName": "Blendshape Deformer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "GPU-accelerated UsdSkel blendshape and inbetween deformer built on the Clay Graph Extension SDK.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "deformer-blendshape",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "deformer",
+    "schema",
+    "ui"
+  ],
+  "permissions": [
+    "gpu.compute",
+    "scene.read",
+    "scene.write",
+    "ui.inspector"
+  ],
+  "abiInterfaces": [
+    "clay.schema",
+    "clay.deformer",
+    "clay.deformer.blendshape_data",
+    "clay.ui"
+  ],
+  "tags": [
+    "deformer",
+    "blendshape",
+    "gpu",
+    "spirv",
+    "official"
+  ]
+}

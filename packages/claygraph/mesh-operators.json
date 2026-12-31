@@ -1,0 +1,40 @@
+{
+  "id": "clay.mesh_operators",
+  "displayName": "Mesh Operators",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Ordered procedural mesh operators (Mirror, Smooth, Reduce, Remesh, and Retopo) built on the public Clay Graph Extension SDK.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "mesh-operators",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "mesh_op",
+    "schema"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "ui.inspector"
+  ],
+  "abiInterfaces": [
+    "clay.schema",
+    "clay.mesh_op",
+    "clay.mesh_edit",
+    "clay.mesh_kernels",
+    "clay.scene"
+  ],
+  "tags": [
+    "mesh",
+    "mirror",
+    "smooth",
+    "reduce",
+    "remesh",
+    "retopo",
+    "procedural",
+    "official"
+  ]
+}

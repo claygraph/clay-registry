@@ -1,0 +1,30 @@
+{
+  "id": "clay.tools.camera_target",
+  "displayName": "Camera Target Tool",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Interactive viewport tool for clicking any scene surface to set the selected camera focus target.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "tools-camera-target",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "viewport.tool"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.tools",
+    "clay.scene"
+  ],
+  "tags": [
+    "tool",
+    "viewport",
+    "camera",
+    "raycast",
+    "focus",
+    "official"
+  ]
+}

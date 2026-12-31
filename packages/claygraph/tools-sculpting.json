@@ -1,0 +1,38 @@
+{
+  "id": "clay.sculpting",
+  "displayName": "Sculpting Tools",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Interactive viewport sculpting and surface-dragging brush tools with exact geodesic falloff, tangent-surface sliding, and Laplacian relaxation.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "tools-sculpting",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "tools",
+    "overlay"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register"
+  ],
+  "abiInterfaces": [
+    "clay.mesh_edit",
+    "clay.spatial",
+    "clay.scene",
+    "clay.selection",
+    "clay.tools",
+    "clay.overlay"
+  ],
+  "tags": [
+    "tool",
+    "sculpting",
+    "brush",
+    "geodesic",
+    "official"
+  ]
+}

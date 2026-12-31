@@ -1,0 +1,35 @@
+{
+  "id": "clay.text",
+  "displayName": "3D Text Generator",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Procedural 3D text mesh generator with system font discovery, OpenType shaping, contour cleanup, and extrusion.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "mesh-text",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "mesh_op",
+    "schema",
+    "commands"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write"
+  ],
+  "abiInterfaces": [
+    "clay.schema",
+    "clay.mesh_op",
+    "clay.commands"
+  ],
+  "tags": [
+    "mesh",
+    "text",
+    "typography",
+    "procedural",
+    "official"
+  ]
+}

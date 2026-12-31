@@ -1,0 +1,33 @@
+{
+  "id": "clay.io.mesh_formats",
+  "displayName": "Mesh Formats (OBJ, STL, PLY, OFF)",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Official Wavefront OBJ (+MTL), Stereolithography STL, Stanford PLY, and Object File Format OFF importers and exporters.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "io-mesh-formats",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "io"
+  ],
+  "permissions": [
+    "fs.read",
+    "fs.write"
+  ],
+  "abiInterfaces": [
+    "clay.io"
+  ],
+  "tags": [
+    "io",
+    "obj",
+    "stl",
+    "ply",
+    "off",
+    "mesh",
+    "official"
+  ]
+}

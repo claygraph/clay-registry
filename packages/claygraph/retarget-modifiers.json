@@ -1,0 +1,28 @@
+{
+  "id": "clay.retarget.modifiers",
+  "displayName": "Retarget Plan Modifiers",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Native retargeting plan-stage modifiers providing FK Rotation, FK Chain, IK Chain, Pelvis Transfer, Pelvis Offset IK, and Plant IK.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "retarget-modifiers",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "retarget"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.retarget"
+  ],
+  "tags": [
+    "retarget",
+    "ik",
+    "animation",
+    "modifier",
+    "official"
+  ]
+}

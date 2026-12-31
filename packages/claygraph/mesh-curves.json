@@ -1,0 +1,45 @@
+{
+  "id": "clay.curves",
+  "displayName": "Curves",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Interactive 3D spline creation and editing tools, curve resampling, curve inspector schema view, and curve manipulation commands.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "mesh-curves",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "commands",
+    "tools",
+    "ui",
+    "overlay"
+  ],
+  "permissions": [
+    "scene.read",
+    "scene.write",
+    "tools.register",
+    "ui.actions",
+    "ui.inspector",
+    "overlay.register"
+  ],
+  "abiInterfaces": [
+    "clay.commands",
+    "clay.scene",
+    "clay.curves",
+    "clay.selection",
+    "clay.mesh_edit",
+    "clay.tools",
+    "clay.overlay",
+    "clay.ui"
+  ],
+  "tags": [
+    "curves",
+    "spline",
+    "modeling",
+    "tool",
+    "official"
+  ]
+}

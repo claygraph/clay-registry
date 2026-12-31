@@ -1,0 +1,29 @@
+{
+  "id": "clay.mesh.laplacian_smooth",
+  "displayName": "Laplacian Smooth",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Procedural mesh modifier performing iterative Laplacian vertex smoothing with optional boundary preservation.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "mesh-laplacian-smooth",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "mesh.operator"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.mesh_op"
+  ],
+  "tags": [
+    "mesh",
+    "laplacian",
+    "smooth",
+    "modifier",
+    "procedural",
+    "official"
+  ]
+}

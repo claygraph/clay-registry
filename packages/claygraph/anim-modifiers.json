@@ -1,0 +1,28 @@
+{
+  "id": "clay.anim.modifiers",
+  "displayName": "Animation Mixer Modifiers",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Animation Mixer modifiers including Stop Motion stepped-hold time remapping.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "anim-modifiers",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "anim_modifier"
+  ],
+  "permissions": [],
+  "abiInterfaces": [
+    "clay.anim_modifier"
+  ],
+  "tags": [
+    "animation",
+    "mixer",
+    "modifier",
+    "stop-motion",
+    "official"
+  ]
+}

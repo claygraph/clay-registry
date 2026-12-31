@@ -1,0 +1,42 @@
+{
+  "id": "clay.deformer.skin",
+  "displayName": "Linear Blend Skinning Deformer",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "GPU-accelerated linear blend skinning deformer for UsdSkel meshes built on the Clay Graph Extension SDK.",
+  "publisher": "claygraph",
+  "trustTier": "official",
+  "repository": "https://github.com/claygraph/clay-plugins",
+  "subdirectory": "deformer-skin",
+  "defaultRef": "main",
+  "minHostAbi": "1.0",
+  "checksumsSupported": true,
+  "capabilities": [
+    "deformer",
+    "schema",
+    "commands",
+    "ui"
+  ],
+  "permissions": [
+    "gpu.compute",
+    "scene.read",
+    "scene.write",
+    "ui.inspector"
+  ],
+  "abiInterfaces": [
+    "clay.schema",
+    "clay.deformer",
+    "clay.deformer.skel_data",
+    "clay.commands",
+    "clay.ui"
+  ],
+  "tags": [
+    "deformer",
+    "skin",
+    "lbs",
+    "rigging",
+    "gpu",
+    "spirv",
+    "official"
+  ]
+}
